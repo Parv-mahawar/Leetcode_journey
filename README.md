@@ -32,7 +32,7 @@ This repository contains my solutions to LeetCode problems, implemented primaril
 Solutions are organized topic-wise for easy navigation.
 
 ### Arrays
-- Reverse Number
+
 
 ## 📈 My Progress
 
