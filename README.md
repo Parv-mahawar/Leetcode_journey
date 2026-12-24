@@ -14,31 +14,14 @@ This repository contains my solutions to LeetCode problems, implemented primaril
 ## 💻 Language
 - Java
 
-## 📚 Topics
-
-| Topic | Status |
-|---|---|
-| Arrays | In Progress |
-| Binary Search | Upcoming |
-| Strings | Upcoming |
-| Linked Lists | Upcoming |
-| Recursion | Upcoming |
-| Trees | Upcoming |
-| Graphs | Upcoming |
-| Dynamic Programming | Upcoming |
-
-## 📝 Problems Solved
-
 Solutions are organized topic-wise for easy navigation.
-
-### Arrays
 
 
 ## 📈 My Progress
 
 I will continuously update this repository as I solve more problems and learn new concepts.
 
-**Consistency over perfection. One problem at a time!**
+**Consistency over perfection. **
 
 ---
 *Learning, practicing, and improving every day.*
